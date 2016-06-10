@@ -1,4 +1,4 @@
-* [Home]()
+* [Home](Home)
 * Syntax
   * [Including Configs](including_configs)
   * [Build Settings](build_settings)

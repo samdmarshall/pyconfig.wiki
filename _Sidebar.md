@@ -1,5 +1,6 @@
 * [Home](Home)
 * Syntax
+  * [Exporting to `.xcconfig`](exporting_configs)
   * [Including Configs](including_configs)
   * [Build Settings](build_settings)
   * [Direct Assignment](direct_assignment)
@@ -8,6 +9,7 @@
   * [Variable Substitution](variable_substitution)
   * Keywords
     * [and](and)
+    * [export](export)
     * [for](for)
     * [if](if)
     * [include](include)

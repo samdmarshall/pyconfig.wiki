@@ -7,6 +7,7 @@
   * [Conditional Variables](conditional_variables)
   * [Inheriting Values](inheriting_values)
   * [Variable Substitution](variable_substitution)
+  * ["Automatic" Values](automatic_values)
   * Keywords
     * [and](and)
     * [export](export)

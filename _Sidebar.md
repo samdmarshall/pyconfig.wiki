@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Testing](testing)
 * Syntax
   * [Exporting to `.xcconfig`](exporting_configs)
   * [Including Configs](including_configs)

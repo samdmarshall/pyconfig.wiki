@@ -19,6 +19,7 @@ PROVISIONING_PROFILE_Release = "App Store Distribution Profile"
 PROVISIONING_PROFILE = $(PROVISIONING_PROFILE_$(CONFIGURATION))
 ```
 
+
 You can also do the same with direct assignment:
 
 ```
@@ -26,6 +27,8 @@ setting PROVISIONING_PROFILE {
 	for *
 }
 ```
+
+To get an `.xcconfig` file that looks like:
 
 ```
 PROVISIONING_PROFILE = 

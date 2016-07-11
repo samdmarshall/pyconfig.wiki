@@ -1,5 +1,5 @@
 # Conditional Variables
-In additional to variable substitution, xcconfig files have a built-in way to perform assignment based on a condition determined at build-time. The `pyconfig` language supports this through the keyword `if`. 
+In additional to variable substitution, xcconfig files have a built-in way to perform assignment based on a condition determined at build-time. The **pyconfig** language supports this through the keyword `if`. 
 
 Example:
 

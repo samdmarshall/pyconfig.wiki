@@ -1,5 +1,5 @@
 # setting
-The `setting` keyword is core to the pyconfig DSL. It is used to declare a build setting variable that should be exported to an `.xcconfig` file.
+The `setting` keyword is core to the **pyconfig** DSL. It is used to declare a build setting variable that should be exported to an `.xcconfig` file.
 
 The expected syntax of `setting` is that it is followed by the name of the build setting, and then optionally if it should inherit a value or what build setting name should be used as part of variable substitution.
 

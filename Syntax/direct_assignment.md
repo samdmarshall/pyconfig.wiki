@@ -14,5 +14,5 @@ This code will produce the following assignment in the generated xcconfig file:
 
 	OTHER_CFLAGS = -Wall -Werror
 
-**Note: When listing values to assign, the `pyconfig` format does NOT support trailing commas on the final list items and may pass linting validation but not generate correctly.**
+Note: When listing values to assign, the **pyconfig** format does NOT support trailing commas on the final list items and may pass linting validation but not generate correctly.
 

@@ -1,5 +1,5 @@
 # Build Settings
-The function of xcconfig files is to define build settings for an Xcode target when run in a specific build configuration. The `pyconfig` language uses simple and declarative statements to outline what the name of the build setting is and encapsulates the scope of how that variable is set in the file.
+The function of xcconfig files is to define build settings for an Xcode target when run in a specific build configuration. The **pyconfig** language uses simple and declarative statements to outline what the name of the build setting is and encapsulates the scope of how that variable is set in the file.
 
 	setting OTHER_LDFLAGS {
 		...

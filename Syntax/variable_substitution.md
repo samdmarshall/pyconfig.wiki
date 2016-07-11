@@ -1,5 +1,5 @@
 # Variable Substitution
-The `pyconfig` language was written with variable subsitution as a first-class feature. By default it will assume you are going to be using different build configurations to denote differences in expected settings. 
+The **pyconfig** language was written with variable subsitution as a first-class feature. By default it will assume you are going to be using different build configurations to denote differences in expected settings. 
 
 Example:
 
@@ -31,7 +31,7 @@ Since this is a powerful way to conditionally supply specific values to the buil
 		}
 	}
 	
-This will cause `pyconfig` to generate the following variables in the xcconfig file:
+This will cause **pyconfig** to generate the following variables in the `.xcconfig` file:
 
 	PRODUCT_NAME_app = "My App"
 	PRODUCT_NAME_xctest = "Unit Test Bundle"

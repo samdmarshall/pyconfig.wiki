@@ -1,6 +1,6 @@
 # if
 
-The pyconfig DSL supports the built-in method of conditional variable assignment that is supported in `.xcconfig` files. For doing this style of conditional assignment use the `if` keyword. Each `if` statement expects an identifier, followed by an equals sign (`=`), followed by another identifier. For example, the following pyconfig code:
+The **pyconfig** DSL supports the built-in method of conditional variable assignment that is supported in `.xcconfig` files. For doing this style of conditional assignment use the `if` keyword. Each `if` statement expects an identifier, followed by an equals sign (`=`), followed by another identifier. For example, the following pyconfig code:
 
 ```
 setting PRODUCT_NAME {

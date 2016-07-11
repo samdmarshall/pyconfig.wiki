@@ -1,6 +1,6 @@
 # "Automatic" Values
 
-Often times you will want to be able to enforce the value of a setting that is defined by Xcode's build settings panel as "Automatic". This can be achieved by declaring the build setting but not giving it a value assignment. To achieve this in the `pyconfig` DSL you declare the setting as such:
+Often times you will want to be able to enforce the value of a setting that is defined by Xcode's build settings panel as "Automatic". This can be achieved by declaring the build setting but not giving it a value assignment. To achieve this in the **pyconfig** DSL you declare the setting as such:
 
 ```
 setting PROVISIONING_PROFILE {
@@ -11,7 +11,7 @@ setting PROVISIONING_PROFILE {
 }
 ```
 
-This will create the following `xcconfig`
+This will create the following `.xcconfig`
 
 ```
 PROVISIONING_PROFILE_Debug =

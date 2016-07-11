@@ -9,7 +9,7 @@ Example:
 		}
 	}
 
-Will generate a line in the xcconfig file that reads:
+Will generate a line in the `.xcconfig` file that reads:
 
 	OTHER_CFLAGS = $(inherited) -Wall
 

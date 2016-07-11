@@ -2,9 +2,9 @@
 * Contributing
   * [Issues](github_issues)
   * [Pull Requests](github_prs)
-* [Testing](testing)
-  * [tox](tox_testing)
-  * [CircleCI](circleci_testing)
+* Testing
+  * [Test Suite](tox_testing)
+  * [Continuous Integration](circleci_testing)
   * [Code Coverage](code_coverage)
 * Syntax
   * [Exporting to `.xcconfig`](exporting_configs)

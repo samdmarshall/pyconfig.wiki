@@ -26,3 +26,4 @@
     * [use](use)
 * Integrations
   * [Xcode](xcode)
+  * [Versioning](versioning)

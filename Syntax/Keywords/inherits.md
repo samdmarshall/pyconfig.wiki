@@ -4,14 +4,11 @@
 
 Using the `inherits` keyword as such:
 
-```
-setting FOO inherits {
-	...
-} 
-```
+	setting FOO inherits {
+		...
+	}
 
 Will generate the following line in the `.xcconfig` file:
 
-```
-FOO = $(inherited) ...
-```
+	FOO = $(inherited) ...
+

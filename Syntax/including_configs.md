@@ -1,5 +1,5 @@
 # Include Statements
-To import values from other `.xcconfig` files, you can use the `include` keyword to have the generated file import another.
+To import values from other `.xcconfig` files, you can use the `!include` keyword to have the generated file import another.
 
 Example:
 

@@ -4,21 +4,18 @@ To cause the generated `.xcconfig` file to include other `.xcconfig` files, you 
 
 Modern Syntax:
 
-```
-!include "Codesign.xcconfig"
-```
+
+	!include "Codesign.xcconfig"
+
 
 Legacy Syntax:
 
-```
-include "Codesign.xcconfig"
-```
+	include "Codesign.xcconfig"
+
 
 
 ## Optional Include
 As of Xcode 8b3, the `xcconfig` DSL supports a new type of include statement that marks the included file as optional. Typically when using `#include`, Xcode will raise a warning if the included file cannot be found on the file-system. To support this type of include statement uses the following syntax in **pyconfig**
 
-```
-?include "MyOptional.xcconfig"
-```
+	?include "MyOptional.xcconfig"
 

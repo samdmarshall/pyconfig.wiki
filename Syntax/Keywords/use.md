@@ -4,11 +4,9 @@ The `use` keyword is a modifier for a `setting` declaration. By default, when pe
 
 The following code will tell the linker that we want to link the Reveal framework when building the `.app` (application), but not when building the `.xctest` (unit test bundle).
 
-```
-setting OTHER_LDFLAGS use WRAPPER_EXTENSION {
-	for app {
-		-framework "Reveal"
+	setting OTHER_LDFLAGS use WRAPPER_EXTENSION {
+		for app {
+			-framework "Reveal"
+		}
+		for xctest
 	}
-	for xctest
-}
-```
